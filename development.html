@@ -107,8 +107,8 @@
         We don't just write code; we design environments. High-trust software solutions built with architectural precision and AI-native intelligence.
       </p>
       <div class="flex gap-4">
-        <button class="bg-primary text-surface px-8 py-4 rounded-lg font-bold hover:brightness-110 active:scale-95 transition-all">Explore Solutions</button>
-        <button class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-lg font-bold hover:bg-surface-container-high active:scale-95 transition-all">Our Process</button>
+        <button onclick="openInitiateModal('Development')" class="bg-primary text-surface px-8 py-4 rounded-lg font-bold hover:brightness-110 active:scale-95 transition-all">Explore Solutions</button>
+        <button onclick="location.href='process.html'" class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-lg font-bold hover:bg-surface-container-high active:scale-95 transition-all">Our Process</button>
       </div>
     </div>
     <div class="relative group">
@@ -148,7 +148,7 @@
         </div>
       </div>
       <!-- AI / Vibe Coding -->
-      <div class="md:col-span-4 bg-[#1a211d] rounded-xl p-10 flex flex-col justify-between border border-primary/20 relative overflow-hidden">
+      <div id="vibe" class="md:col-span-4 bg-[#1a211d] rounded-xl p-10 flex flex-col justify-between border border-primary/20 relative overflow-hidden" style="scroll-margin-top:100px">
         <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent"></div>
         <div class="relative z-10">
           <div class="flex justify-between items-start mb-6">
@@ -158,12 +158,12 @@
           <h3 class="font-headline text-3xl font-bold mb-4">AI &amp; Vibe Coding</h3>
           <p class="text-on-surface-variant text-sm leading-relaxed opacity-80">LLM integration and prompt-engineered workflows that transform standard products into intelligent companions.</p>
         </div>
-        <a href="#" class="text-primary font-bold flex items-center gap-2 group relative z-10">
+        <a href="ai-consulting.html" class="text-primary font-bold flex items-center gap-2 group relative z-10">
           Learn the vibe <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
         </a>
       </div>
       <!-- Architecture -->
-      <div class="md:col-span-4 bg-surface-container rounded-xl p-10 flex flex-col justify-center items-center gap-6 text-center border border-outline-variant/10">
+      <div id="architecture" class="md:col-span-4 bg-surface-container rounded-xl p-10 flex flex-col justify-center items-center gap-6 text-center border border-outline-variant/10" style="scroll-margin-top:100px">
         <span class="material-symbols-outlined text-primary text-6xl">architecture</span>
         <div>
           <h3 class="font-headline text-2xl font-bold mb-2">Solution Architecture</h3>
@@ -171,7 +171,7 @@
         </div>
       </div>
       <!-- Hosting -->
-      <div class="md:col-span-8 relative rounded-xl overflow-hidden group border border-outline-variant/10">
+      <div id="hosting" class="md:col-span-8 relative rounded-xl overflow-hidden group border border-outline-variant/10" style="scroll-margin-top:100px">
         <img class="absolute inset-0 w-full h-full object-cover opacity-20 transition-transform duration-700 group-hover:scale-105"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGzR9Sn2rqHZoB81s8La8ww4189hKSkYChcM_0NUJ6ArHxhN-pDXbkO0RaYukD5Im8sYYJOa5vGzQxJwx5nYAWYL7Z3HPutho6TaEE_1YOCt1jSwoe6xiHieOFAIWYfsFT_tGFDDSaYuh2nE3K1ETHKR4aP1yVLPzy6rNBf5_XwxiY_dA3JG8mjxhxxA9jfm6RNLvBL-JzZfr9wIJ8vjGRoJaK72fzWABFSpAAXVgKc55Cwmohc6S49kpG-Bo7vtPLg2krPOK6mw"
           alt="Datacenter server room">
@@ -297,12 +297,12 @@
   </div>
   <div class="w-px h-6 bg-outline-variant/30"></div>
   <div class="flex gap-6">
-    <button class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Architecture</button>
-    <button class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Vibe Coding</button>
-    <button class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Hosting</button>
+    <button onclick="document.getElementById('architecture').scrollIntoView({behavior:'smooth'})" class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Architecture</button>
+    <button onclick="document.getElementById('vibe').scrollIntoView({behavior:'smooth'})" class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Vibe Coding</button>
+    <button onclick="document.getElementById('hosting').scrollIntoView({behavior:'smooth'})" class="text-[11px] font-bold uppercase tracking-wider text-[#dde4dd]/60 hover:text-primary transition-colors">Hosting</button>
   </div>
   <div class="w-px h-6 bg-outline-variant/30"></div>
-  <button class="text-[11px] font-extrabold uppercase tracking-widest text-primary flex items-center gap-2 hover:brightness-110">
+  <button onclick="openInitiateModal('Development')" class="text-[11px] font-extrabold uppercase tracking-widest text-primary flex items-center gap-2 hover:brightness-110">
     Build Now <span class="material-symbols-outlined text-sm">bolt</span>
   </button>
 </div>

@@ -114,7 +114,7 @@
         </p>
         <div class="flex flex-wrap gap-4">
           <button onclick="openInitiateModal('Email Infrastructure')" class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label font-bold text-base hover:shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all">Audit My Domain</button>
-          <button class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-lg font-label font-bold text-base hover:bg-surface-bright transition-colors">View Services</button>
+          <button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-lg font-label font-bold text-base hover:bg-surface-bright transition-colors">View Services</button>
         </div>
       </div>
       <div class="relative group">
@@ -137,7 +137,7 @@
   </section>
 
   <!-- Services Bento -->
-  <section class="px-8 py-24 bg-surface-container">
+  <section id="services" class="px-8 py-24 bg-surface-container" style="scroll-margin-top:80px">
     <div class="max-w-7xl mx-auto">
       <div class="mb-16 text-center lg:text-left">
         <h2 class="text-3xl md:text-5xl font-headline font-bold mb-4 tracking-tight">Core Competencies</h2>
@@ -272,7 +272,7 @@
               </div>
             </div>
             <div class="pt-6">
-              <button class="w-full py-4 bg-primary text-on-primary font-label font-bold rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+              <button onclick="openInitiateModal('Email Infrastructure')" class="w-full py-4 bg-primary text-on-primary font-label font-bold rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
                 Request Tech Audit <span class="material-symbols-outlined text-sm">arrow_forward</span>
               </button>
             </div>
