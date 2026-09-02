@@ -27,7 +27,7 @@
       }).then(() => {
         btn.style.display = 'none';
         msg.style.color = '#4edea3';
-        msg.textContent = '✓ Received. We'll be in touch within 24h.';
+        msg.textContent = '✓ Received. We\'ll be in touch within 24h.';
         msg.style.display = 'block';
         document.getElementById('footer-form').reset();
       }).catch(() => {
