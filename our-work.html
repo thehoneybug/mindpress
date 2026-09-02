@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mindpress | Our Work</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta name="theme-color" content="#10B981">
+<meta property="og:title" content="Mindpress | Our Work">
+<meta property="og:description" content="Real problems. Real constraints. Real outcomes. Field-proven systems across energy, automation, and enterprise operations.">
+<meta property="og:type" content="website">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface": "#09100c", "primary": "#10B981", "on-primary": "#002111",
+          "primary-container": "#005230", "on-primary-container": "#4edea3",
+          "secondary": "#a8cfc1", "on-secondary": "#11362d",
+          "tertiary": "#c7c3e2", "on-tertiary": "#2f2e46",
+          "background": "#09100c", "on-background": "#dde4dd",
+          "surface-container-lowest": "#050b08", "surface-container-low": "#0e1511",
+          "surface-container": "#1a211d", "surface-container-high": "#242c27",
+          "surface-container-highest": "#2e3731",
+          "on-surface": "#dde4dd", "on-surface-variant": "#c1c9c1",
+          "outline": "#8a938c", "outline-variant": "#414942"
+        },
+        borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px" },
+        fontFamily: { "headline": ["Inter"], "body": ["Inter"], "label": ["Inter"] }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  @keyframes hub-spin { 0% { transform:rotate(0deg) scale(1); filter:drop-shadow(0 0 4px rgba(239,68,68,0.5)); } 50% { transform:rotate(180deg) scale(1.35); filter:drop-shadow(0 0 10px rgba(239,68,68,0.95)); } 100% { transform:rotate(360deg) scale(1); filter:drop-shadow(0 0 4px rgba(239,68,68,0.5)); } }
+  @keyframes press-shimmer { 0% { background-position:0% center; } 100% { background-position:250% center; } }
+  @keyframes livepulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:0.35; transform:scale(0.75); } }
+  body { font-family: 'Inter', sans-serif; }
+  .glass-effect { backdrop-filter: blur(16px); }
+  .accordion-body { display:none; }
+  .accordion-body.open { display:block; }
+</style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e1511] shadow-[0px_4px_40px_rgba(221,228,221,0.06)]">
+  <div class="flex justify-between items-center px-8 h-20 max-w-[1440px] mx-auto">
+    <a href="index.html" class="inline-flex items-center" style="border:1px solid rgba(78,222,163,0.25);border-radius:9px;padding:5px 12px;background:rgba(78,222,163,0.04);transition:all 0.3s" onmouseover="this.style.borderColor='rgba(78,222,163,0.55)';this.style.background='rgba(78,222,163,0.09)'" onmouseout="this.style.borderColor='rgba(78,222,163,0.25)';this.style.background='rgba(78,222,163,0.04)'"><span class="text-2xl font-black text-[#dde4dd]" style="letter-spacing:-0.05em">mind<span style="background:linear-gradient(90deg,#10B981,#4edea3,#86efac,#a7f3d0,#86efac,#4edea3,#10B981);background-size:300% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:press-shimmer 2.5s linear infinite">press</span></span><span class="material-symbols-outlined" style="font-size:0.5em;color:#ef4444;line-height:1;margin-top:-0.6em;margin-left:2px;font-variation-settings:'FILL' 1,'wght' 300,'GRAD' 0,'opsz' 20;animation:hub-spin 5s ease-in-out infinite;background:#060e09;border-radius:50%;padding:0.18em;display:inline-flex;align-items:center;justify-content:center">hub</span></a>
+    <div class="hidden md:flex gap-8 items-center font-['Inter'] font-medium text-[0.875rem] tracking-tight">
+      <a href="index.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Home</a>
+      <a href="development.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Services</a>
+      <a href="our-work.html" class="text-[#4edea3] font-semibold border-b-2 border-[#4edea3] pb-1 transition-all duration-300">Our Work</a>
+      <a href="process.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Process Consulting</a>
+      <a href="ai-consulting.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">AI Consulting</a>
+      <a href="managed-support.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Managed Support</a>
+      <a href="about.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">About</a>
+      <a href="contact.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Contact</a>
+    </div>
+    <div class="flex items-center gap-6">
+      <button onclick="openInitiateModal()" class="bg-[#10B981] text-[#002111] px-6 py-2 rounded-lg font-bold font-['Inter'] active:scale-95 transition-transform">Get Started</button>
+      <span onclick="toggleMobileNav()" class="material-symbols-outlined text-[#dde4dd] opacity-80 cursor-pointer hover:text-[#4edea3] transition-colors md:hidden" style="-webkit-tap-highlight-color:transparent">menu</span>
+    </div>
+  </div>
+  <!-- Mobile nav -->
+  <div id="mobile-nav" style="display:none;flex-direction:column;gap:0;border-top:1px solid rgba(78,222,163,0.1);background:#0e1511">
+    <a href="index.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5 hover:text-[#4edea3]">Home</a>
+    <a href="development.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5 hover:text-[#4edea3]">Services</a>
+    <a href="our-work.html" class="px-8 py-4 text-[#4edea3] font-bold text-sm border-b border-[#dde4dd]/5">Our Work</a>
+    <a href="process.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Process Consulting</a>
+    <a href="ai-consulting.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">AI Consulting</a>
+    <a href="managed-support.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Managed Support</a>
+    <a href="about.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5 hover:text-[#4edea3]">About</a>
+    <a href="contact.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5 hover:text-[#4edea3]">Contact</a>
+  </div>
+</nav>
+<script>
+  function toggleMobileNav(){var n=document.getElementById('mobile-nav');n.style.display=n.style.display==='flex'?'none':'flex';}
+  function toggleStory(id){var b=document.getElementById(id);var c=document.getElementById(id+'-chevron');var l=document.getElementById(id+'-label');var open=b.classList.toggle('open');if(c)c.style.transform=open?'rotate(180deg)':'rotate(0deg)';if(l)l.textContent=open?'Close story':'Read the full story';}
+</script>
+
+<main>
+
+  <!-- Hero -->
+  <section class="relative pt-36 pb-20 px-8 overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none select-none overflow-hidden flex items-center justify-end">
+      <span style="font-size:26vw;font-weight:900;letter-spacing:-0.05em;color:#dde4dd;opacity:0.03;line-height:0.85;white-space:nowrap;font-family:Inter,sans-serif">WORK.</span>
+    </div>
+    <div class="max-w-7xl mx-auto w-full relative z-10">
+      <span class="font-label text-primary uppercase tracking-[0.2em] text-xs font-bold mb-5 block">Field-Proven</span>
+      <h1 class="text-5xl md:text-7xl font-headline font-black leading-[0.95] mb-6" style="letter-spacing:-0.04em">Real problems.<br>Real constraints.<br><span style="background:linear-gradient(135deg,#4edea3 0%,#10B981 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Real outcomes.</span></h1>
+      <p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">We don't ship slideware. Every system below runs in production — moving real data, under real constraints, for real operations. One of them you can open in a new tab and use right now.</p>
+    </div>
+  </section>
+
+  <!-- Proof Bar -->
+  <section class="px-8 pb-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-surface-container-low p-8 rounded-lg border-l-4 border-primary">
+        <div class="text-3xl font-headline font-black mb-1">100+</div>
+        <div class="text-on-surface-variant font-label text-[10px] uppercase font-bold tracking-widest">Enterprise Clients</div>
+      </div>
+      <div class="bg-surface-container-low p-8 rounded-lg border-l-4" style="border-color:#3b82f6">
+        <div class="text-3xl font-headline font-black mb-1">3</div>
+        <div class="text-on-surface-variant font-label text-[10px] uppercase font-bold tracking-widest">Continents Served</div>
+      </div>
+      <div class="bg-surface-container-low p-8 rounded-lg border-l-4 border-tertiary">
+        <div class="text-3xl font-headline font-black mb-1">12+</div>
+        <div class="text-on-surface-variant font-label text-[10px] uppercase font-bold tracking-widest">Monthly Launches</div>
+      </div>
+      <div class="bg-surface-container-low p-8 rounded-lg border-l-4 border-primary">
+        <div class="text-3xl font-headline font-black mb-1">99.9%</div>
+        <div class="text-on-surface-variant font-label text-[10px] uppercase font-bold tracking-widest">Uptime Architecture</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PIEBENCH SHOWPIECE ===================== -->
+  <section class="px-8 py-16 max-w-7xl mx-auto">
+    <div class="rounded-2xl overflow-hidden border border-primary/20 bg-surface-container">
+
+      <!-- Hero image -->
+      <div class="relative">
+        <img src="assets/work/piebench-hero.png" alt="pieBench — A system that adapts. Field operations software for smart-meter rollouts." class="w-full object-cover" style="max-height:520px">
+        <span class="absolute top-5 left-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-widest bg-primary/10 text-on-primary-container border border-primary/30">
+          <span class="material-symbols-outlined text-primary" style="font-size:14px;animation:livepulse 1.6s infinite">circle</span> Our Own Product · Live
+        </span>
+      </div>
+
+      <div class="p-8 md:p-14">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase mb-4">Energy Sector — Live Product</span>
+            <h2 class="text-4xl md:text-5xl font-headline font-black" style="letter-spacing:-0.03em">pieBench</h2>
+            <p class="text-on-surface-variant mt-2 text-lg">The field-operations platform built for smart-meter rollouts.</p>
+          </div>
+          <a href="https://piebench.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3.5 rounded-lg font-bold text-sm active:scale-95 transition-all self-start">
+            View the live product <span class="material-symbols-outlined" style="font-size:18px">north_east</span>
+          </a>
+        </div>
+
+        <!-- Problem framing with cinematic stills -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+          <div class="relative rounded-xl overflow-hidden min-h-[220px] flex items-end bg-surface-container-lowest">
+            <img src="assets/work/piebench-grid.png" alt="215 million meters still read by hand" class="absolute inset-0 w-full h-full object-cover opacity-90">
+            <div class="relative p-6 z-10" style="background:linear-gradient(0deg,#050b08 0%,transparent 100%)">
+              <div class="text-2xl font-black text-on-surface mb-1">215M meters, still read by hand.</div>
+              <div class="text-sm text-primary">Paper. Dead zones. Guesswork.</div>
+            </div>
+          </div>
+          <div class="relative rounded-xl overflow-hidden min-h-[220px] flex items-end bg-surface-container-lowest">
+            <img src="assets/work/piebench-meter.png" alt="Old analog kilowatt-hour meter" class="absolute inset-0 w-full h-full object-cover opacity-90">
+            <div class="relative p-6 z-10" style="background:linear-gradient(0deg,#050b08 0%,transparent 100%)">
+              <div class="text-2xl font-black text-on-surface mb-1">No proof. No audit trail.</div>
+              <div class="text-sm text-primary">"Record an inaccurate reading — nothing to contradict it."</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The build -->
+        <div class="mb-4">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-5">What We Built</h3>
+          <p class="text-on-surface-variant leading-relaxed max-w-3xl mb-8">A multi-tenant field-operations platform where every meter installation is verifiable. <span class="text-on-surface font-semibold">Agent submits. System flags. Supervisor decides — with full context.</span> Every execution records the agent ID, device, GPS coordinates, timestamp, and the reviewer's approval decision. Completed installations sync straight through to the billing and HES systems.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">my_location</span>
+            <div><div class="font-bold text-sm mb-1">GPS-Verified Capture</div><div class="text-on-surface-variant text-xs leading-relaxed">Geofenced check-in, selfie attendance, and a GPS trail on every field visit.</div></div>
+          </div>
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">rule</span>
+            <div><div class="font-bold text-sm mb-1">QC Approval Routing</div><div class="text-on-surface-variant text-xs leading-relaxed">Rules evaluate every submission at capture time — flag, auto-reject, or route for review.</div></div>
+          </div>
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">sync_alt</span>
+            <div><div class="font-bold text-sm mb-1">Billing / HES Sync</div><div class="text-on-surface-variant text-xs leading-relaxed">Approved installations post back to billing and asset systems automatically.</div></div>
+          </div>
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">groups</span>
+            <div><div class="font-bold text-sm mb-1">Teams & Contractors</div><div class="text-on-surface-variant text-xs leading-relaxed">Field teams, external workforce providers, and role-based approval hierarchies.</div></div>
+          </div>
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">leaderboard</span>
+            <div><div class="font-bold text-sm mb-1">Performance Levels</div><div class="text-on-surface-variant text-xs leading-relaxed">A public index of field-execution ability. Best teams surface, best teams rise.</div></div>
+          </div>
+          <div class="flex gap-3 p-5 rounded-lg bg-surface-container">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-size:20px;flex-shrink:0">verified_user</span>
+            <div><div class="font-bold text-sm mb-1">Complete Audit Trail</div><div class="text-on-surface-variant text-xs leading-relaxed">Every action recorded and reviewable — accountability built into the core.</div></div>
+          </div>
+        </div>
+
+        <!-- Inside the app -->
+        <div class="mb-4 mt-12">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Inside The App</h3>
+          <p class="text-on-surface-variant leading-relaxed max-w-3xl mb-8">The Scout mobile app puts the whole workflow in a field agent's hand — go on duty, pick up dispatched work orders, navigate to service points, and capture verified installations offline.</p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-dashboard.png" alt="Scout field-agent dashboard — on/off duty and daily progress" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Field-agent dashboard</p>
+          </div>
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-workorders.png" alt="Scout work orders list with live statuses" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Live work orders</p>
+          </div>
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-job.png" alt="Scout job with consumer count and start job action" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Job — 2,562 service points</p>
+          </div>
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-map.png" alt="Scout field map with GPS service-point pins" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Field map — 251 SPs</p>
+          </div>
+        </div>
+
+        <!-- The capture flow -->
+        <div class="mb-4">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">The Capture Flow — Every Install, Verified</h3>
+          <p class="text-on-surface-variant leading-relaxed max-w-3xl mb-8">Scan the new meter, photograph the install, lock the GPS. No proof, no submission — and every field is captured against the service point on the ground.</p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 mb-10 max-w-3xl mx-auto">
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-capture-meter.png" alt="Scout new-meter capture — barcode scan and serial number" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Scan the new meter</p>
+          </div>
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-capture-photo.png" alt="Scout install photo capture" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Photograph the install</p>
+          </div>
+          <div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/15 bg-surface-container-lowest">
+              <img src="assets/work/app-capture-gps.png" alt="Scout GPS lock — verified location capture" class="w-full" loading="lazy">
+            </div>
+            <p class="text-on-surface-variant text-xs mt-3 text-center">Lock the GPS</p>
+          </div>
+        </div>
+
+        <!-- Closing line + link -->
+        <div class="rounded-xl p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6 bg-surface-container-high border border-outline-variant/10">
+          <div class="flex-1">
+            <div class="text-lg font-bold mb-1">A system built for the ground reality — not the whiteboard.</div>
+            <p class="text-on-surface-variant text-sm">Live, in production, and open to explore.</p>
+          </div>
+          <a href="https://piebench.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm active:scale-95 transition-all self-start whitespace-nowrap">
+            Open piebench.com <span class="material-symbols-outlined" style="font-size:18px">north_east</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MORE CASE STUDIES ===================== -->
+  <section id="stories" class="px-8 pb-8 max-w-7xl mx-auto">
+    <div class="mb-10">
+      <span class="font-label text-primary uppercase tracking-[0.2em] text-xs font-bold mb-3 block">Stories From The Ground</span>
+      <h2 class="text-4xl font-headline font-black tracking-tight" style="letter-spacing:-0.04em">More systems, more sectors.</h2>
+      <p class="text-on-surface-variant mt-3 max-w-xl">Every one solved a problem that direct integration couldn't. Click any story for the full picture.</p>
+    </div>
+
+    <div class="space-y-6">
+
+      <!-- Story: The Dome -->
+      <div class="rounded-2xl border border-outline-variant/20 bg-surface-container overflow-hidden">
+        <div class="p-8 md:p-10">
+          <span class="inline-block px-3 py-1 rounded-lg bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase mb-4">Energy Sector — Case Study</span>
+          <h3 class="text-2xl md:text-3xl font-headline font-black mb-4" style="letter-spacing:-0.03em">Building the Dome —<br>61 Isolated Data Centers, One Unified Layer</h3>
+          <div class="space-y-2 mb-6 max-w-3xl">
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#f87171] mt-0.5" style="font-size:16px;flex-shrink:0">error</span><p class="text-on-surface-variant text-sm">61 isolated legacy data centers. No central visibility. Consumer data locked away. Audits impossible. Zero consumer-facing services.</p></div>
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5" style="font-size:16px;flex-shrink:0">check_circle</span><p class="text-on-surface-variant text-sm">A unified intelligence layer above the DCs — consumer apps, online payments, dashboards, and mobile field inspection. Ran flawlessly for 10 years.</p></div>
+          </div>
+          <div class="flex flex-wrap gap-6 mb-6">
+            <div><div class="text-2xl font-black text-primary">61</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Data Centers</div></div>
+            <div><div class="text-2xl font-black text-primary">10 yrs</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">In Production</div></div>
+            <div><div class="text-2xl font-black text-primary">Live</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Consumer App + Payments</div></div>
+          </div>
+          <button onclick="toggleStory('dome')" class="flex items-center gap-2 text-primary font-bold text-sm hover:opacity-80 transition-opacity active:scale-95">
+            <span id="dome-label">Read the full story</span>
+            <span class="material-symbols-outlined" id="dome-chevron" style="font-size:18px;transition:transform 0.3s">expand_more</span>
+          </button>
+        </div>
+        <div id="dome" class="accordion-body border-t border-outline-variant/15">
+          <div class="p-8 md:p-10 space-y-8 max-w-3xl">
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-[#f87171] mb-3">The Problem</h4><p class="text-on-surface-variant leading-relaxed text-sm">A national energy operation ran 61 independent, legacy data centers — each an island. There was no central view of consumers, no way to audit across regions, and not a single consumer-facing service. Direct integration was impossible: incompatible stacks, strict security boundaries, decades of accumulated divergence.</p></div>
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-3">What We Built</h4><p class="text-on-surface-variant leading-relaxed text-sm">Rather than replace the data centers, we built an intelligence layer <em>above</em> them — a unified dome that read from all 61 without disturbing them. On top of that layer: a consumer app, online payments, management dashboards, and a mobile app for field inspection teams.</p></div>
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-3">The Outcome</h4><p class="text-on-surface-variant leading-relaxed text-sm">For the first time, the organisation had one view of every consumer and every region — and consumers had digital services they'd never had before. The platform ran in production for 10 years.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Story: Smart Meter Rollout -->
+      <div class="rounded-2xl border border-outline-variant/20 bg-surface-container overflow-hidden">
+        <div class="p-8 md:p-10">
+          <span class="inline-block px-3 py-1 rounded-lg bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase mb-4">Energy Sector — Case Study</span>
+          <h3 class="text-2xl md:text-3xl font-headline font-black mb-4" style="letter-spacing:-0.03em">Smart Meter Rollout:<br>From Black Box to Full Visibility</h3>
+          <div class="space-y-2 mb-6 max-w-3xl">
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#f87171] mt-0.5" style="font-size:16px;flex-shrink:0">error</span><p class="text-on-surface-variant text-sm">Installation data moved between teams manually — no visibility, no accountability, consumers lost in the system.</p></div>
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5" style="font-size:16px;flex-shrink:0">check_circle</span><p class="text-on-surface-variant text-sm">Real-time upload, automated sanitisation, live progress tracking, and error reporting keyed to process numbers.</p></div>
+          </div>
+          <div class="flex flex-wrap gap-6 mb-6">
+            <div><div class="text-2xl font-black text-primary">3</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Teams Connected</div></div>
+            <div><div class="text-2xl font-black text-primary">Zero</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Lost Activations</div></div>
+            <div><div class="text-2xl font-black text-primary">Live</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Root Cause Reports</div></div>
+          </div>
+          <button onclick="toggleStory('meter')" class="flex items-center gap-2 text-primary font-bold text-sm hover:opacity-80 transition-opacity active:scale-95">
+            <span id="meter-label">Read the full story</span>
+            <span class="material-symbols-outlined" id="meter-chevron" style="font-size:18px;transition:transform 0.3s">expand_more</span>
+          </button>
+        </div>
+        <div id="meter" class="accordion-body border-t border-outline-variant/15">
+          <div class="p-8 md:p-10 space-y-8 max-w-3xl">
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-[#f87171] mb-3">The Problem</h4><p class="text-on-surface-variant leading-relaxed text-sm">Smart-meter installation data had to travel from the installation team to the billing team before a consumer's new meter appeared in billing. That handoff was entirely manual — spreadsheets, emails, follow-up calls — with offline data sanitisation adding delay and error. Errors were silently dropped; some consumers never saw their new meter in billing at all. Direct API integration was impossible due to disparate stacks and strict security policies.</p></div>
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-3">What We Built</h4><p class="text-on-surface-variant leading-relaxed text-sm">An instant on-site upload portal for installers, server-side automated sanitisation, a download portal for the billing team to pull processed data and report progress, and a process-reference number on every record so errors could be traced to their source and attributed to a team.</p></div>
+            <div><h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-3">The Outcome</h4><p class="text-on-surface-variant leading-relaxed text-sm">For the first time, management could see exactly where any activation stood, which team held it, and whether it was on track. Bottlenecks became visible and attributable, error rates dropped sharply, and post-launch there were zero lost meter activations.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Story: Outreach Pulse -->
+      <div class="rounded-2xl border border-outline-variant/20 bg-surface-container overflow-hidden">
+        <div class="p-8 md:p-10">
+          <span class="inline-block px-3 py-1 rounded-lg bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase mb-4">Automation — Case Study</span>
+          <h3 class="text-2xl md:text-3xl font-headline font-black mb-4" style="letter-spacing:-0.03em">The Outreach Pulse System</h3>
+          <div class="space-y-2 mb-6 max-w-3xl">
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#f87171] mt-0.5" style="font-size:16px;flex-shrink:0">error</span><p class="text-on-surface-variant text-sm">A high-growth agency spent 15 hours weekly manually checking email deliverability across 40+ separate accounts.</p></div>
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5" style="font-size:16px;flex-shrink:0">check_circle</span><p class="text-on-surface-variant text-sm">An autonomous monitoring engine — custom APIs plus AI classification — flags low-performing accounts in real time.</p></div>
+          </div>
+          <div class="flex flex-wrap gap-6">
+            <div><div class="text-2xl font-black text-primary">100%</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Autonomous</div></div>
+            <div><div class="text-2xl font-black text-primary">-15</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Hours Weekly</div></div>
+            <div><div class="text-2xl font-black text-primary">Live</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Incident Response</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Story: 4% Bounce -->
+      <div class="rounded-2xl border border-outline-variant/20 bg-surface-container overflow-hidden">
+        <div class="p-8 md:p-10">
+          <span class="inline-block px-3 py-1 rounded-lg bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase mb-4">E-Commerce — Case Study</span>
+          <h3 class="text-2xl md:text-3xl font-headline font-black mb-4" style="letter-spacing:-0.03em">The 4% Bounce Rate Alert</h3>
+          <div class="space-y-2 mb-6 max-w-3xl">
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#f87171] mt-0.5" style="font-size:16px;flex-shrink:0">error</span><p class="text-on-surface-variant text-sm">An international retailer was losing conversion momentum with no visibility into traffic anomalies.</p></div>
+            <div class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-0.5" style="font-size:16px;flex-shrink:0">check_circle</span><p class="text-on-surface-variant text-sm">An intelligent 4% threshold bounce-alert system, integrated directly into core operations.</p></div>
+          </div>
+          <div class="flex flex-wrap gap-6">
+            <div><div class="text-2xl font-black text-primary">$10Ks</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Monthly Recovery</div></div>
+            <div><div class="text-2xl font-black text-primary">4%</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Alert Threshold</div></div>
+            <div><div class="text-2xl font-black text-primary">Real-time</div><div class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Anomaly Detection</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Capabilities strip -->
+  <section class="px-8 py-16 max-w-7xl mx-auto">
+    <span class="font-label text-primary uppercase tracking-[0.2em] text-xs font-bold mb-3 block">What This Proves</span>
+    <h2 class="text-3xl font-headline font-black tracking-tight mb-8" style="letter-spacing:-0.03em">The capabilities behind the work.</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <a href="development.html" class="group p-7 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/30 transition-colors">
+        <span class="material-symbols-outlined text-primary mb-3" style="font-size:28px">hub</span>
+        <div class="font-bold mb-1">Systems Integration</div>
+        <div class="text-on-surface-variant text-xs leading-relaxed">Unifying disparate, un-connectable systems — without ripping them out.</div>
+      </a>
+      <a href="automation.html" class="group p-7 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/30 transition-colors">
+        <span class="material-symbols-outlined text-primary mb-3" style="font-size:28px">bolt</span>
+        <div class="font-bold mb-1">Workflow Automation</div>
+        <div class="text-on-surface-variant text-xs leading-relaxed">Autonomous engines that remove hours of manual checking and handoffs.</div>
+      </a>
+      <a href="ai-consulting.html" class="group p-7 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/30 transition-colors">
+        <span class="material-symbols-outlined text-primary mb-3" style="font-size:28px">neurology</span>
+        <div class="font-bold mb-1">AI Intelligence Layers</div>
+        <div class="text-on-surface-variant text-xs leading-relaxed">Classification and decisioning that flag what matters, in real time.</div>
+      </a>
+      <a href="email.html" class="group p-7 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/30 transition-colors">
+        <span class="material-symbols-outlined text-primary mb-3" style="font-size:28px">mail</span>
+        <div class="font-bold mb-1">Enterprise Deliverability</div>
+        <div class="text-on-surface-variant text-xs leading-relaxed">Communication systems built for scale and an ironclad reputation.</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-8 pb-8 max-w-7xl mx-auto">
+    <div class="rounded-2xl overflow-hidden text-center px-8 py-20" style="border:1px solid rgba(78,222,163,0.15);background:linear-gradient(135deg,#0d1a14 0%,#111e17 60%,#0e1a13 100%)">
+      <h2 class="text-4xl md:text-5xl font-headline font-black mb-4" style="letter-spacing:-0.04em">Your operation is the next story.</h2>
+      <p class="text-on-surface-variant max-w-xl mx-auto mb-8">Bring us the problem direct integration can't solve. We'll architect the system that does.</p>
+      <button onclick="openInitiateModal()" class="bg-primary text-on-primary px-10 py-4 rounded-lg font-bold text-lg active:scale-95 transition-all shadow-lg shadow-primary/10">Initiate Project</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#09100c] w-full py-12">
+  <div class="max-w-[1440px] mx-auto px-8">
+    <div class="mb-20 rounded-2xl overflow-hidden" style="border:1px solid rgba(78,222,163,0.15);background:linear-gradient(135deg,#0d1a14 0%,#111e17 60%,#0e1a13 100%)">
+      <div class="px-10 py-14 md:px-16 md:py-16">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-12">
+          <div class="flex-1">
+            <span class="font-label text-primary uppercase tracking-[0.2em] text-xs font-bold mb-4 block">We Build For Others Too</span>
+            <h2 class="text-4xl md:text-6xl font-headline font-black text-on-surface leading-[0.92] mb-4" style="letter-spacing:-0.04em">Want a website<br><span style="background:linear-gradient(135deg,#4edea3 0%,#10B981 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">like ours?</span></h2>
+            <p class="text-on-surface-variant text-sm leading-relaxed max-w-sm">Zero templates. Precision-built. Drop your details and we'll reach out within 24 hours.</p>
+          </div>
+          <form id="footer-form" class="flex-1 flex flex-col gap-4" onsubmit="footerFormSubmit(event)">
+            <div class="flex flex-col sm:flex-row gap-3">
+              <input id="ff-name" type="text" placeholder="Your name" required autocomplete="name" style="flex:1;background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+              <input id="ff-email" type="email" placeholder="Your email" required autocomplete="email" style="flex:1;background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+            </div>
+            <input id="ff-idea" type="text" placeholder="What do you have in mind? (optional)" autocomplete="off" style="background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+            <div class="flex items-center gap-4">
+              <button id="ff-btn" type="submit" style="background:#10B981;color:#002111;padding:13px 28px;border-radius:8px;font-weight:700;font-size:14px;font-family:Inter,sans-serif;border:none;cursor:pointer;display:flex;align-items:center;gap:8px;transition:filter .2s;white-space:nowrap" onmouseover="this.style.filter='brightness(1.1)'" onmouseout="this.style.filter='none'">
+                Let's Talk <span class="material-symbols-outlined" style="font-size:18px">arrow_forward</span>
+              </button>
+              <span id="ff-msg" style="display:none;font-size:12px;font-family:Inter,sans-serif"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center py-8 border-t border-[#dde4dd]/15 font-['Inter'] text-[0.6875rem] font-semibold uppercase tracking-widest">
+      <p class="text-[#dde4dd] opacity-60">© 2025 Mindpress Digital. All rights reserved.</p>
+      <div class="flex gap-8 mt-4 md:mt-0">
+        <a href="index.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Home</a>
+        <a href="our-work.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Our Work</a>
+        <a href="about.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">About</a>
+        <a href="contact.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Nav Dock -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 md:hidden">
+  <div class="glass-effect bg-[#0e1511]/80 rounded-lg px-6 py-3 flex items-center gap-8 shadow-2xl border border-primary/20">
+    <a href="index.html"><span class="material-symbols-outlined text-on-surface-variant">home</span></a>
+    <a href="our-work.html"><span class="material-symbols-outlined text-primary">grid_view</span></a>
+    <a href="development.html"><span class="material-symbols-outlined text-on-surface-variant">architecture</span></a>
+    <a href="contact.html"><span class="material-symbols-outlined text-on-surface-variant">mail</span></a>
+  </div>
+</div>
+
+<script src="modal.js"></script>
+<script src="fx.js"></script>
+<script src="footer-form.js"></script>
+</body>
+</html>
