@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Amanat – Masjid & Mohalla Committee Accounts App | Mindpress</title>
+<link rel="icon" type="image/svg+xml" href="assets/amanat/amanat-icon.svg">
+<link rel="apple-touch-icon" href="assets/amanat/amanat-icon-512.png">
+<meta name="theme-color" content="#0B4F5C">
+<meta name="description" content="Amanat keeps masjid, mohalla and community committee accounts: monthly dues, donations, chanda, spending and receipts, clear for every member.">
+<link rel="canonical" href="https://mindpresstech.com/amanat.html">
+<meta property="og:title" content="Amanat – Masjid & Mohalla Committee Accounts App | Mindpress">
+<meta property="og:description" content="Amanat keeps masjid, mohalla and community committee accounts: monthly dues, donations, chanda, spending and receipts, clear for every member.">
+<meta property="og:type" content="website">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface": "#09100c", "primary": "#10B981", "on-primary": "#002111",
+          "primary-container": "#005230", "on-primary-container": "#4edea3",
+          "secondary": "#a8cfc1", "tertiary": "#c7c3e2",
+          "surface-container-low": "#0e1511", "surface-container": "#1a211d",
+          "surface-container-high": "#242c27", "surface-container-highest": "#2e3731",
+          "on-surface": "#dde4dd", "on-surface-variant": "#c1c9c1",
+          "outline": "#8a938c", "outline-variant": "#414942"
+        },
+        fontFamily: { "headline": ["Inter"], "body": ["Inter"], "label": ["Inter"] }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  body { font-family: 'Inter', sans-serif; }
+  @keyframes hub-spin { 0% { transform:rotate(0deg) scale(1); filter:drop-shadow(0 0 4px rgba(239,68,68,0.5)); } 50% { transform:rotate(180deg) scale(1.35); filter:drop-shadow(0 0 10px rgba(239,68,68,0.95)); } 100% { transform:rotate(360deg) scale(1); filter:drop-shadow(0 0 4px rgba(239,68,68,0.5)); } }
+</style>
+<style>
+  .am-saffron{color:#E0A526}.am-bg-saffron{background:#E0A526;color:#14262B}
+  .am-card{background:#0f1a1c;border:1px solid rgba(224,165,38,0.16);border-radius:16px}
+  .am-teal{background:linear-gradient(135deg,#0F6272,#083C47)}
+  .am-prose h2{color:#E0A526;font-weight:800;font-size:1.35rem;margin:2.2rem 0 .6rem;letter-spacing:-0.02em}
+  .am-prose p,.am-prose li{color:#c1c9c1;line-height:1.75}
+  .am-prose ul{list-style:disc;padding-left:1.3em;margin:.4rem 0}
+  .am-prose li{margin:.3rem 0}.am-prose b{color:#dde4dd}
+  .am-prose a{color:#E0A526;text-decoration:underline}
+</style>
+</head>
+<body class="bg-surface text-on-surface">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e1511] shadow-[0px_4px_40px_rgba(221,228,221,0.06)]">
+  <div class="flex justify-between items-center px-8 h-20 max-w-[1440px] mx-auto">
+    <a href="index.html" class="inline-flex items-center" style="border:1px solid rgba(78,222,163,0.25);border-radius:9px;padding:5px 12px;background:rgba(78,222,163,0.04);transition:all 0.3s" onmouseover="this.style.borderColor='rgba(78,222,163,0.55)';this.style.background='rgba(78,222,163,0.09)'" onmouseout="this.style.borderColor='rgba(78,222,163,0.25)';this.style.background='rgba(78,222,163,0.04)'"><span class="text-2xl font-black text-[#dde4dd]" style="letter-spacing:-0.05em">mind<span style="background:linear-gradient(90deg,#10B981,#4edea3,#86efac,#a7f3d0,#86efac,#4edea3,#10B981);background-size:300% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:press-shimmer 2.5s linear infinite">press</span></span><span class="material-symbols-outlined" style="font-size:0.5em;color:#ef4444;line-height:1;margin-top:-0.6em;margin-left:2px;font-variation-settings:'FILL' 1,'wght' 300,'GRAD' 0,'opsz' 20;animation:hub-spin 5s ease-in-out infinite;background:#060e09;border-radius:50%;padding:0.18em;display:inline-flex;align-items:center;justify-content:center">hub</span></a>
+    <div class="hidden md:flex gap-8 items-center font-['Inter'] font-medium text-[0.875rem] tracking-tight">
+      <a href="index.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Home</a>
+      <a href="development.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Services</a>
+      <a href="our-work.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Our Work</a>
+      <a href="process.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Process Consulting</a>
+      <a href="ai-consulting.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">AI Consulting</a>
+      <a href="managed-support.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Managed Support</a>
+      <a href="about.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">About</a>
+      <a href="contact.html" class="text-[#dde4dd] opacity-80 hover:text-[#4edea3] hover:opacity-100 transition-all duration-300">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button onclick="openInitiateModal()" class="bg-[#10B981] text-[#002111] px-6 py-2 rounded-lg font-bold font-['Inter'] active:scale-95 transition-transform">Get Started</button>
+      <span onclick="toggleMobileNav()" class="material-symbols-outlined text-[#dde4dd] opacity-80 cursor-pointer hover:text-[#4edea3] transition-colors md:hidden" style="-webkit-tap-highlight-color:transparent">menu</span>
+    </div>
+  </div>
+  <div id="mobile-nav" style="display:none;flex-direction:column;gap:0;border-top:1px solid rgba(78,222,163,0.1);background:#0e1511">
+    <a href="index.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Home</a>
+    <a href="development.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Services</a>
+      <a href="our-work.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5 hover:text-[#4edea3]">Our Work</a>
+    <a href="process.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Process Consulting</a>
+    <a href="ai-consulting.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">AI Consulting</a>
+    <a href="managed-support.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Managed Support</a>
+    <a href="about.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">About</a>
+    <a href="contact.html" class="px-8 py-4 text-[#dde4dd] font-medium text-sm border-b border-[#dde4dd]/5">Contact</a>
+  </div>
+</nav>
+
+<main class="pt-20">
+
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 am-teal opacity-90"></div>
+  <div class="absolute -right-24 -top-24 w-[520px] h-[520px] opacity-[0.07]" aria-hidden="true"><svg viewBox="0 0 108 108"><g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M34,34 H74 V74 H34 Z"/><path d="M54,25.7 L82.3,54 L54,82.3 L25.7,54 Z"/></g></svg></div>
+  <div class="relative max-w-6xl mx-auto px-8 py-20 md:py-28 flex flex-col md:flex-row items-center gap-12">
+    <img src="assets/amanat/amanat-icon-512.png" alt="Amanat app icon" class="w-36 h-36 md:w-48 md:h-48 rounded-[2.2rem] shadow-2xl">
+    <div class="text-center md:text-left">
+      <span class="uppercase tracking-[0.2em] text-xs font-bold am-saffron">Android app · by Mindpress</span>
+      <h1 class="text-5xl md:text-7xl font-black text-white mt-3 mb-4" style="letter-spacing:-0.04em">Amanat</h1>
+      <p class="text-xl md:text-2xl text-[#D5E7EA] font-medium max-w-2xl">Masjid &amp; mohalla committee accounts, clear and trusted for every member.</p>
+      <p class="text-[#D5E7EA]/80 mt-4 max-w-2xl">Track monthly dues, donations and chanda, record spending, and give everyone an honest view of where the money stands.</p>
+      <div class="flex flex-wrap gap-3 mt-8 justify-center md:justify-start">
+        <a href="https://play.google.com/store/apps/details?id=com.qbgroup.committee" target="_blank" rel="noopener" class="inline-flex items-center gap-2 am-bg-saffron px-6 py-3.5 rounded-lg font-bold text-sm active:scale-95 transition-transform"><span class="material-symbols-outlined" style="font-size:20px">shop</span> Get it on Google Play</a>
+        <a href="mailto:mindpress.technologies@gmail.com?subject=Amanat%20for%20our%20committee" class="inline-flex items-center gap-2 border border-white/30 text-white px-6 py-3.5 rounded-lg font-bold text-sm hover:bg-white/10 transition-colors">Set up your committee</a>
+      </div>
+      <p class="text-xs text-[#D5E7EA]/60 mt-3">Coming soon to Google Play.</p>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-8 py-20">
+  <span class="uppercase tracking-[0.2em] text-xs font-bold am-saffron">The meaning</span>
+  <h2 class="text-3xl md:text-5xl font-black mt-3 mb-5" style="letter-spacing:-0.03em">Amanat means a trust.</h2>
+  <p class="text-on-surface-variant text-lg max-w-3xl leading-relaxed">The money a community gives to its masjid or committee is held in trust. Amanat makes that trust visible: every rupee recorded, every change logged, every member able to see where things stand, without exposing anyone's private giving.</p>
+</section>
+
+<section class="max-w-6xl mx-auto px-8 pb-16">
+  <h2 class="text-2xl md:text-3xl font-black mb-8" style="letter-spacing:-0.03em">For members</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">receipt_long</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Your dues, clearly</h3><p class="text-on-surface-variant text-sm leading-relaxed">See exactly what you owe and every payment you have made, month by month.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">picture_as_pdf</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">One-page statement</h3><p class="text-on-surface-variant text-sm leading-relaxed">Download a PDF of your dues and payments whenever you need it.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">notifications_active</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Dues reminders</h3><p class="text-on-surface-variant text-sm leading-relaxed">A gentle reminder on your phone each month, and important notices from your committee.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">account_balance_wallet</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Committee totals</h3><p class="text-on-surface-variant text-sm leading-relaxed">See what each committee has collected, spent and holds in hand. No guesswork.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">call</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Reach the right person</h3><p class="text-on-surface-variant text-sm leading-relaxed">Call or WhatsApp your mohalla admin or treasurer in one tap.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">lock</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">App lock</h3><p class="text-on-surface-variant text-sm leading-relaxed">Protect the app with your fingerprint or phone PIN.</p></div></div>
+</section>
+
+<section class="max-w-6xl mx-auto px-8 pb-16">
+  <h2 class="text-2xl md:text-3xl font-black mb-8" style="letter-spacing:-0.03em">For treasurers and admins</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">add_card</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Record in seconds</h3><p class="text-on-surface-variant text-sm leading-relaxed">Money in, money out and donations, each with a date, mode and sub-head.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">call_split</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Split payments</h3><p class="text-on-surface-variant text-sm leading-relaxed">One person pays for several sub-heads at once. One entry, one receipt.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">chat</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">WhatsApp receipts</h3><p class="text-on-surface-variant text-sm leading-relaxed">Send a receipt from your own phone the moment someone pays.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">diamond</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Donated items</h3><p class="text-on-surface-variant text-sm leading-relaxed">Track gold, goods and materials separately from cash: quantity, value and who keeps them.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">tune</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Fees your way</h3><p class="text-on-surface-variant text-sm leading-relaxed">Monthly and joining fees, a member's own amount, and exemptions for some months.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">campaign</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Campaigns</h3><p class="text-on-surface-variant text-sm leading-relaxed">Raise money for one cause with a target, an end date and named collectors.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">download</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Export everything</h3><p class="text-on-surface-variant text-sm leading-relaxed">Statements and dues lists as PDF, CSV and Excel.</p></div><div class="am-card p-6"><span class="material-symbols-outlined am-saffron" style="font-size:28px">push_pin</span><h3 class="font-bold text-lg mt-3 mb-1 text-on-surface">Notices</h3><p class="text-on-surface-variant text-sm leading-relaxed">Post updates, pin the important ones and set a date to hide them.</p></div></div>
+</section>
+
+<section class="max-w-6xl mx-auto px-8 pb-16">
+  <div class="am-card p-8 md:p-12">
+    <h2 class="text-2xl md:text-3xl font-black mb-3" style="letter-spacing:-0.03em">Organised the way your community works</h2>
+    <p class="text-on-surface-variant mb-8 max-w-3xl">Each sub-head keeps its own money, for example Imam salary, masjid maintenance or a flood relief fund.</p>
+    <div class="flex flex-col md:flex-row items-stretch gap-4 text-center">
+      <div class="flex-1 am-teal rounded-xl p-6"><div class="text-xs uppercase tracking-widest am-saffron font-bold">Mohalla</div><div class="text-white font-bold mt-2">Qureshi Mohalla</div></div>
+      <span class="material-symbols-outlined self-center am-saffron rotate-90 md:rotate-0">arrow_forward</span>
+      <div class="flex-1 am-teal rounded-xl p-6"><div class="text-xs uppercase tracking-widest am-saffron font-bold">Committee</div><div class="text-white font-bold mt-2">Masjid Qadeem</div></div>
+      <span class="material-symbols-outlined self-center am-saffron rotate-90 md:rotate-0">arrow_forward</span>
+      <div class="flex-1 am-teal rounded-xl p-6"><div class="text-xs uppercase tracking-widest am-saffron font-bold">Sub-head</div><div class="text-white font-bold mt-2">Imam Salary · ₹600 / month</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-8 pb-16">
+  <h2 class="text-2xl md:text-3xl font-black mb-8" style="letter-spacing:-0.03em">Trust and privacy, built in</h2>
+  <div class="grid md:grid-cols-2 gap-4"><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">visibility_off</span><p class="text-on-surface-variant text-sm leading-relaxed">Members see only their own dues and payments, plus each committee's totals.</p></div><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">person_off</span><p class="text-on-surface-variant text-sm leading-relaxed">Donor names are never shown to members. Donors can give privately or anonymously.</p></div><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">history</span><p class="text-on-surface-variant text-sm leading-relaxed">Every entry, edit, void and fee change is logged with who did it and when.</p></div><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">block</span><p class="text-on-surface-variant text-sm leading-relaxed">Mistakes are voided with a reason, never silently deleted.</p></div><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">admin_panel_settings</span><p class="text-on-surface-variant text-sm leading-relaxed">Roles (Admin, Treasurer, Full view, Member) are enforced by the server, not just the app.</p></div><div class="flex gap-4 items-start am-card p-5"><span class="material-symbols-outlined am-saffron">backup</span><p class="text-on-surface-variant text-sm leading-relaxed">Accounts are backed up every night, encrypted.</p></div></div>
+</section>
+
+<section class="max-w-4xl mx-auto px-8 pb-20">
+  <h2 class="text-2xl md:text-3xl font-black mb-8" style="letter-spacing:-0.03em">Questions</h2>
+  <div class="flex flex-col gap-3"><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">Who is Amanat for?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">Masjid committees, mohalla and welfare committees, madrasa accounts and any community group that collects monthly contributions or donations.</p></details><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">Does Amanat collect or move money?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">No. Amanat keeps the accounts. Money is paid to your treasurer the way it always has been, and the treasurer records it.</p></details><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">Can other mohallas see our accounts?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">No. A mohalla's people, dues, donations and accounts are visible only to its own members and officials. Even the person who runs the platform cannot open them.</p></details><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">How do I get a login?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">Your mohalla admin adds you and gives you a login with your mobile number or email. You can change your password any time.</p></details><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">How do we start using Amanat for our committee?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">Write to <a href="mailto:mindpress.technologies@gmail.com" class="am-saffron underline">mindpress.technologies@gmail.com</a> and we will set up your mohalla and its admin.</p></details><details class="am-card p-5 group"><summary class="font-bold cursor-pointer text-on-surface list-none flex justify-between items-center">How do I delete my account?<span class="material-symbols-outlined am-saffron group-open:rotate-45 transition-transform">add</span></summary><p class="text-on-surface-variant text-sm leading-relaxed mt-3">In the app: ⋮ → Account and theme → Delete my account. Or see <a href="amanat-delete-account.html" class="am-saffron underline">delete your account</a>.</p></details></div>
+  <div class="flex flex-wrap gap-x-8 gap-y-2 mt-12 text-sm">
+    <a href="amanat-privacy.html" class="am-saffron underline">Privacy policy</a>
+    <a href="amanat-delete-account.html" class="am-saffron underline">Delete your account</a>
+    <a href="mailto:mindpress.technologies@gmail.com" class="am-saffron underline">mindpress.technologies@gmail.com</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-[#09100c] py-12">
+  <div class="max-w-[1440px] mx-auto px-8">
+    <!-- CTA Band -->
+    <div class="mb-12 rounded-2xl overflow-hidden" style="border:1px solid rgba(78,222,163,0.15);background:linear-gradient(135deg,#0d1a14 0%,#111e17 60%,#0e1a13 100%)">
+      <div class="px-10 py-14 md:px-16 md:py-16">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-12">
+          <div class="flex-1">
+            <span class="font-label text-primary uppercase tracking-[0.2em] text-xs font-bold mb-4 block">We Build For Others Too</span>
+            <h2 class="text-4xl md:text-6xl font-headline font-black text-on-surface leading-[0.92] mb-4" style="letter-spacing:-0.04em">Want a website<br><span style="background:linear-gradient(135deg,#4edea3 0%,#10B981 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">like ours?</span></h2>
+            <p class="text-on-surface-variant text-sm leading-relaxed max-w-sm">Zero templates. Precision-built. Drop your details and we'll reach out within 24 hours.</p>
+          </div>
+          <form id="footer-form" class="flex-1 flex flex-col gap-4" onsubmit="footerFormSubmit(event)">
+            <div class="flex flex-col sm:flex-row gap-3">
+              <input id="ff-name" type="text" placeholder="Your name" required autocomplete="name" style="flex:1;background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+              <input id="ff-email" type="email" placeholder="Your email" required autocomplete="email" style="flex:1;background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+            </div>
+            <input id="ff-idea" type="text" placeholder="What do you have in mind? (optional)" autocomplete="off" style="background:#1a211d;color:#dde4dd;border:1px solid #3f4940;border-radius:8px;padding:13px 16px;font-size:14px;font-family:Inter,sans-serif;outline:none;transition:border .2s" onfocus="this.style.borderColor='rgba(78,222,163,.5)'" onblur="this.style.borderColor='#3f4940'">
+            <div class="flex items-center gap-4">
+              <button id="ff-btn" type="submit" style="background:#10B981;color:#002111;padding:13px 28px;border-radius:8px;font-weight:700;font-size:14px;font-family:Inter,sans-serif;border:none;cursor:pointer;display:flex;align-items:center;gap:8px;transition:filter .2s;white-space:nowrap" onmouseover="this.style.filter='brightness(1.1)'" onmouseout="this.style.filter='none'">
+                Let's Talk <span class="material-symbols-outlined" style="font-size:18px">arrow_forward</span>
+              </button>
+              <span id="ff-msg" style="display:none;font-size:12px;font-family:Inter,sans-serif"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row justify-between items-center py-8 border-t border-[#dde4dd]/15 font-['Inter'] text-[0.6875rem] font-semibold uppercase tracking-widest">
+      <p class="text-[#dde4dd] opacity-60">© 2025 Mindpress Digital. All rights reserved.</p>
+      <div class="flex gap-8 mt-4 md:mt-0">
+        <a href="index.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Home</a>
+        <a href="development.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Services</a>
+      <a href="our-work.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Our Work</a>
+        <a href="about.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">About</a>
+        <a href="contact.html" class="text-[#dde4dd] opacity-60 hover:text-[#4edea3] transition-colors">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="modal.js"></script>
+<script src="fx.js"></script>
+<script src="footer-form.js"></script>
+</body>
+</html>
